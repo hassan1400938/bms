@@ -43,11 +43,11 @@ export default function Home() {
           </a>
           <a
             className="flex justify-center text-black"
-            href="mailto:info@haxsun.com"
+            href="mailto:sales@haxsun.com"
           >
             <strong>Email Us:&nbsp;</strong>
             <span className="text-zinc-600 hover:text-[#FAB60D] underline italic">
-              info@haxsun.com
+              sales@haxsun.com
             </span>
           </a>
         </div>
