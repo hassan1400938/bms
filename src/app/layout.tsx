@@ -16,9 +16,9 @@ export const metadata: Metadata = {
   icons: {
     icon: "/favicon.png",
   },
-  title: "Haxsun Solar Energy Pakistan | Green Energy, Faster ROI",
+  title: "BMS - Welcome to Bat Makers Sports",
   description:
-    "Haxsun provides reliable on-grid & off-grid solar system design, installation, and maintenance across Pakistan. Switch to green energy, reduce electricity bills, and achieve faster ROI with expert solar solutions for homes and businesses.",
+    "We Cricket Bat Maker are working in the cricket bat manufacturing field since 1996.",
 };
 
 export default function RootLayout({
