@@ -2,8 +2,8 @@ import Image from "next/image";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-start py-8 px-16 bg-white dark:bg-black">
+    <div className="flex min-h-screen items-center justify-center md:bg-orange-200 font-sans">
+      <main className="flex min-h-screen w-full max-w-5/6 flex-col items-center justify-start py-8 md:px-16 bg-white">
         <Image
           src="/bms-logo.jpg"
           alt="bat maker sports"
@@ -19,13 +19,13 @@ export default function Home() {
           priority
         /> */}
         <div className="flex flex-col items-center gap-6 text-center">
-          <h1 className="text-3xl font-bold underline tracking-tight text-black dark:text-zinc-50">
+          <h1 className="text-3xl font-bold underline tracking-tight text-[#FC7C05]">
             The website is under construction
           </h1>
-          <h2 className="text-xl font-semibold tracking-tight text-black dark:text-zinc-50">
+          <h2 className="text-2xl font-semibold tracking-tight text-black">
             About us
           </h2>
-          <p className="text-lg leading-8 text-zinc-600 dark:text-zinc-400">
+          <p className="text-lg leading-8 text-black">
             Nestled in the industrious city of Sialkot—global hub for premium
             cricket equipment—Bat Maker Sports stands as a dedicated creator of
             high-performance cricket gear. With a focus on traditional
@@ -40,7 +40,7 @@ export default function Home() {
         <div className="flex flex-col gap-4 mt-8 text-base font-medium">
           <a
             // className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-[#0864F9]
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-[#F15F1B] px-5 text-background transition-colors hover:bg-[#FAB60D] dark:hover:bg-[#ccc]"
+            className="flex h-12 w-full items-center justify-center gap-2 rounded-full text-white bg-[#FC7C05] px-5 transition-colors hover:bg-orange-700"
             href="http://wa.me/923227359238"
           >
             Let's Connect on WhatsApp
@@ -50,7 +50,7 @@ export default function Home() {
             href="mailto:info@batmakersports.com"
           >
             <strong>Email Us:&nbsp;</strong>
-            <span className="text-zinc-600 hover:text-[#F15F1B] underline italic">
+            <span className="text-[#FC7C05] hover:text-orange-700 underline italic">
               info@batmakersports.com
             </span>
           </a>
