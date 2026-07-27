@@ -2,10 +2,10 @@ import Image from "next/image";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center md:bg-orange-200 font-sans">
-      <main className="flex min-h-screen w-full max-w-5/6 flex-col items-center justify-start py-8 md:px-16 bg-white">
+    <div className="flex min-h-screen items-center justify-center md:bg-[linear-gradient(to_bottom,rgba(0,0,0,0.2),rgba(0,0,0,0.2)),url('/bg3.jpg')] md:bg-no-repeat md:bg-cover md:bg-center font-sans">
+      <main className="flex min-h-screen w-full max-w-4/5 md:max-w-3/4 flex-col items-center justify-start py-8 md:px-16 bg-white">
         <Image
-          src="/bms-logo.jpg"
+          src="/logo.jpg"
           alt="bat maker sports"
           width={240}
           height={240}
